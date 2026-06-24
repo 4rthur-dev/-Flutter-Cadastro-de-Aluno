@@ -1,6 +1,4 @@
-[README.md](https://github.com/user-attachments/files/29290542/README.md)# 📚 Flutter Login & Student Registration App
-
-Aplicativo mobile desenvolvido em **Flutter** com sistema de login, cadastro de alunos e listagem com visualização de detalhes.
+Aplicativo mobile desenvolvido em Flutter com sistema de login, cadastro de alunos e listagem com visualização de detalhes.
 
 ---
 
