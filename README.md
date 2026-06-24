@@ -130,6 +130,5 @@ flutter run
 
 ## 📌 Observações
 
-- Os dados dos alunos são armazenados **apenas em memória** (lista global). Ao reiniciar o app, os cadastros são perdidos.
-- Para persistência de dados, considere integrar **SharedPreferences**, **SQLite** ou um backend.
+- Os dados dos alunos são armazenados apenas em memória (lista global). Ao reiniciar o app, os cadastros são perdidos.
 
